@@ -1,0 +1,22 @@
+{
+  "name": "kimiko",
+  "description": "Your Kimiko meetings, transcripts, notes and tasks in Cursor, through the local MCP server inside the Kimiko app (this plugin's server entry uses the Mac path; on Windows, use Kimiko → Settings → Connections → Add to Cursor), with a skill that teaches the agent to use it.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Inovia AI Solutions LTD",
+    "email": "info@kimiko.app"
+  },
+  "homepage": "https://kimiko.app/?utm_source=cursor-marketplace&utm_medium=referral&utm_campaign=mcp#mcp-connector",
+  "repository": "https://github.com/InoviaTechAI/kimiko-mcp",
+  "license": "MIT-0",
+  "keywords": [
+    "meetings",
+    "meeting-notes",
+    "transcripts",
+    "tasks",
+    "mcp",
+    "local-first"
+  ],
+  "logo": "assets/kimiko-logo.svg",
+  "mcpServers": ".mcp.json"
+}

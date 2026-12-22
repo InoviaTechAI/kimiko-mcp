@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "Kimiko": {
+      "command": "/Applications/Kimiko.app/Contents/MacOS/kimiko-mcp"
+    }
+  }
+}

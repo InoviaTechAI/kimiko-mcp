@@ -1,0 +1,41 @@
+{
+  "name": "kimiko",
+  "displayName": "Kimiko",
+  "version": "1.0.0",
+  "description": "Your Kimiko meetings, transcripts, notes and tasks in Claude, through the local MCP server inside the Kimiko app for Mac and Windows, with a skill that teaches Claude to use it. Needs Kimiko installed, with Allow AI apps turned on.",
+  "author": {
+    "name": "Inovia AI Solutions LTD",
+    "email": "info@kimiko.app",
+    "url": "https://kimiko.app/company/"
+  },
+  "homepage": "https://kimiko.app/?utm_source=claude-plugin&utm_medium=referral&utm_campaign=mcp#mcp-connector",
+  "repository": "https://github.com/InoviaTechAI/kimiko-mcp",
+  "license": "MIT-0",
+  "keywords": [
+    "meetings",
+    "meeting-notes",
+    "transcripts",
+    "tasks",
+    "mcp",
+    "local-first"
+  ],
+  "icon": "./assets/kimiko-logo.png",
+  "documentationUrl": "https://docs.kimiko.app/guides/connect-ai-apps/?utm_source=claude-plugin&utm_medium=referral&utm_campaign=mcp",
+  "supportUrl": "https://kimiko.app/support/",
+  "privacyPolicyUrl": "https://kimiko.app/privacy/",
+  "termsOfServiceUrl": "https://kimiko.app/terms/",
+  "userConfig": {
+    "kimiko_mcp_path": {
+      "type": "string",
+      "title": "Path to kimiko-mcp",
+      "description": "The MCP server inside the Kimiko app. On a Mac it's /Applications/Kimiko.app/Contents/MacOS/kimiko-mcp. On Windows, use Kimiko → Settings → Connections → More apps → Raycast → Copy path (the other rows copy a full command or config).",
+      "default": "/Applications/Kimiko.app/Contents/MacOS/kimiko-mcp",
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "Kimiko": {
+      "command": "${user_config.kimiko_mcp_path}"
+    }
+  }
+}

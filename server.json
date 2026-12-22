@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "app.kimiko/kimiko",
+  "title": "Kimiko",
+  "description": "Kimiko, the local-first AI note taker: MCP for your meetings, notes and tasks. Off by default.",
+  "version": "0.9.26",
+  "websiteUrl": "https://kimiko.app/?utm_source=mcp-registry&utm_medium=referral&utm_campaign=mcp#mcp-connector",
+  "repository": {
+    "url": "https://github.com/InoviaTechAI/kimiko-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://kimiko.app/brand/kimiko-logo-dark-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ]
+}
